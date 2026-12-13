@@ -1,0 +1,24 @@
+# Clinical Data Manager Training Tracker
+**Schedule:** 2.5 hrs/day | 5 days/week (12.5 hrs/week)
+**Target Completion:** 14 Weeks (70 Study Days)
+
+## Current Status
+* **Current Module:** Module 1 – Clinical Trial Basics
+* **Current Day:** Day 1 of 5
+* **Total Hours Logged:** 0.0 / 175 hrs
+* **Modules Passed (80%+ Required):** 0 / 10
+
+## Module & Gate Log
+- [ ] **Module 1 (Days 1–5):** Clinical Trial Basics | Gate Score: ___%
+- [ ] **Module 2 (Days 6–10):** GCP & Data Privacy | Gate Score: ___%
+- [ ] **Module 3 (Days 11–20):** Protocol & CRF Design | Gate Score: ___%
+- [ ] **Module 4 (Days 21–25):** Data Cleaning & Queries | Gate Score: ___%
+- [ ] **Module 5 (Days 26–35):** CDISC Standards (CDASH/SDTM) | Gate Score: ___%
+- [ ] **Module 6 (Days 36–45):** Database Build, Edit Checks & UAT | Gate Score: ___%
+- [ ] **Module 7 (Days 46–52):** External Data & Medical Coding | Gate Score: ___%
+- [ ] **Module 8 (Days 53–60):** RBQM & Safety Reconciliation | Gate Score: ___%
+- [ ] **Module 9 (Days 61–65):** Database Lock & Vendor Leadership | Gate Score: ___%
+- [ ] **Module 10 (Days 66–70):** End-to-End Capstone Simulation | Final Score: ___%
+
+## Daily Study Log
+* *Day 1:* Setting up GitHub portfolio repository and starting Module 1, Day 1.

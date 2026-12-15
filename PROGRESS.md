@@ -4,8 +4,8 @@
 
 ## Current Status
 * **Current Module:** Module 1 – Clinical Trial Basics
-* **Current Day:** Day 2 of 5
-* **Total Hours Logged:** 2.5 / 175 hrs
+* **Current Day:** Day 3 of 5
+* **Total Hours Logged:** 5.0 / 175 hrs
 * **Modules Passed (80%+ Required):** 0 / 10
 
 ## Module & Gate Log
@@ -23,3 +23,4 @@
 ## Daily Study Log
 * *Day 1:* Setting up GitHub portfolio repository and starting Module 1, Day 1.
 * *Day 1 (2.5 hrs):* Completed Clinical Trial Phases, Data Flow Mapping, and CRC vs. CDM comparison (Score: 85%).
+* *Day 2 (2.5 hrs):* Completed Core Clinical Trial Documents & 6-Stage Data Lifecycle (Score: 88%).

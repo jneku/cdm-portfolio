@@ -4,13 +4,13 @@
 
 ## Current Status
 * **Current Module:** Module 2 – GCP Current Module:** Module 1 – Clinical Trial Basics Data Privacy
-* **Current Day:** Day 10 of 70 (Module 2 Gate Test)
-* **Total Hours Logged:** 22.5 / 175 hrs
-* **Modules Passed (80%+ Required):** 1 / 10
+* **Current Day:** Day 11 of 70 (Module 3, Day 1)
+* **Total Hours Logged:** 25.0 / 175 hrs
+* **Modules Passed (80%+ Required):** 2 / 10
 
 ## Module & Gate Log
 - [x] **Module 1 (Days 1–5):** Clinical Trial Basics | Gate Score: 92.5% (PASSED)
-- [ ] **Module 2 (Days 6–10):** GCP & Data Privacy | Gate Score: ___%
+- [x] **Module 2 (Days 6–10):** GCP - [ ] **Module 2 (Days 6–10):** GCP & Data Privacy | Gate Score: ___% Data Privacy | Gate Score: 92.5% (PASSED)
 - [ ] **Module 3 (Days 11–20):** Protocol & CRF Design | Gate Score: ___%
 - [ ] **Module 4 (Days 21–25):** Data Cleaning & Queries | Gate Score: ___%
 - [ ] **Module 5 (Days 26–35):** CDISC Standards (CDASH/SDTM) | Gate Score: ___%
@@ -31,3 +31,4 @@
 * *Day 7 (2.5 hrs):* Completed FDA 21 CFR Part 11 & Audit Trail Investigation Lab (Score: 87%).
 * *Day 8 (2.5 hrs):* Completed Patient Data Privacy (HIPAA, GDPR & De-identification) Lab (Score: 93%).
 * *Day 9 (2.5 hrs):* Completed Protocol Deviations, Fraud/Anomaly Detection & FDA Inspection Readiness Lab (Score: 91%).
+* *Day 10 (2.5 hrs):* Passed Module 2 Readiness Gate Test with 92.5% (18.5/20). Unlocked Module 3.
